@@ -5,7 +5,7 @@
 
 ```bash
 # как root на новом сервере:
-git clone <repo-url> && cd admin-utils
+git clone https://github.com/coca-in-a-cola-iaac/server-admin-scripts.git && cd server-admin-scripts
 bash scripts/new-server.sh            # one-shot: 10..50 + gate
 # ключ спросит интерактивно; либо заранее:
 #   export TYLER_SSH_KEY="$(cat ~/.ssh/id_ed25519.pub)"
